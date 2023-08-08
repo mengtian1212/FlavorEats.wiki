@@ -66,7 +66,7 @@
 * On the last section, I can view all the reviews for this restaurant.
 * I can click the like button to save this restaurant to my favorates list.
 
-### Create a restaurant
+### Restaurant management
 * I can fill in a form to populate the description, address, preview image to create a new restaurant.
 * In the restaurant manager, I can click add menu items to open up a form to add a new menu item to the restaurant.
 * In the restaurant manager, I can click delete restaurant button to delete this restaurant.
