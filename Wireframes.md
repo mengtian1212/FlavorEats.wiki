@@ -29,3 +29,6 @@
 ## Checkout page
 <img width="761" alt="checkout-page" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/9da45983-0826-4aed-b3b0-4a8f1dd251a8">
 
+## Past orders
+<img width="925" alt="past-orders" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/fb4d5d4a-f390-44a2-a161-5ba7834413d0">
+
