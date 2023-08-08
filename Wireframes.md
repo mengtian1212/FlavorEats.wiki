@@ -13,3 +13,7 @@
 ## Restaurant page
 <img width="1078" alt="restaurant-details" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/2baadfe4-4ce8-4a21-9333-a9f9c01cae32">
 
+## Menu item modal
+![image](https://github.com/mengtian1212/FlavorEats/assets/43865099/7d14890c-5639-483d-a698-1ca5a1a6c128)
+
+
