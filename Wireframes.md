@@ -9,3 +9,7 @@
 
 ## Homepage
 <img width="971" alt="homepage" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/c4ccf4d4-58d0-4e5a-b419-9f344bb1d06d">
+
+## Restaurant page
+<img width="1078" alt="restaurant-details" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/2baadfe4-4ce8-4a21-9333-a9f9c01cae32">
+
