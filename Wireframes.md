@@ -6,3 +6,7 @@
 
 ## Sign up modal
 <img width="406" alt="signup" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/b2335c80-8add-496e-aacb-05f9fd66ede3">
+
+## Homepage
+
+<img width="1292" alt="homepage1" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/f109c570-bf08-4c70-9722-84dfa5b40533">
