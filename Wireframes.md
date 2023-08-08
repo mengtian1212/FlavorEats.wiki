@@ -17,10 +17,14 @@
 
 ![image](https://github.com/mengtian1212/FlavorEats/assets/43865099/7d14890c-5639-483d-a698-1ca5a1a6c128)
 
+
 ## User dropdown menu
 <img width="207" alt="user-dropdown" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/e9a8e45e-e32d-416d-9b4a-50edf8be186a">
 
 ## Add an item to new cart
 <img width="229" alt="add-to-new-cart" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/4bd6f5d1-b54c-4e1d-abc8-c32b4365c25f">
 
+## Shopping carts dropd
+<img width="554" alt="shopping-carts" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/ef74a2c4-99d0-4714-86f3-f42f0a415d89">
+owns
 
