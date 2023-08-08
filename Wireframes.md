@@ -18,6 +18,5 @@
 
 ## Add an item to new cart
 <img width="229" alt="add-to-new-cart" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/4bd6f5d1-b54c-4e1d-abc8-c32b4365c25f">
-ew cart
 
 
