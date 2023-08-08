@@ -3,3 +3,6 @@
 
 ## Log in modal
 <img width="411" alt="login" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/017353a9-7fba-4137-a16f-633f5a9cca05">
+
+## Sign up modal
+<img width="406" alt="signup" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/b2335c80-8add-496e-aacb-05f9fd66ede3">
