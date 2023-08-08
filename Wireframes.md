@@ -8,4 +8,4 @@
 <img width="406" alt="signup" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/b2335c80-8add-496e-aacb-05f9fd66ede3">
 
 ## Homepage
-<img width="971" alt="homepage" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/9b24eb14-ffbd-49ef-9695-848454be6ace">
+<img width="971" alt="homepage" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/c4ccf4d4-58d0-4e5a-b419-9f344bb1d06d">
