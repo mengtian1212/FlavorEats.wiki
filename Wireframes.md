@@ -17,8 +17,7 @@
 <img width="1073" alt="restaurant-details" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/b32c63e5-ec2a-40a7-aa66-abf9757ff0e6">
 
 ## Menu item modal
-
-![image](https://github.com/mengtian1212/FlavorEats/assets/43865099/7d14890c-5639-483d-a698-1ca5a1a6c128)
+![7  menu-item-modal](https://github.com/mengtian1212/FlavorEats/assets/43865099/c8a80ed7-2c3f-4217-81e4-7212e64dcd81)
 
 ## Add an item to new cart
 <img width="229" alt="add-to-new-cart" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/4bd6f5d1-b54c-4e1d-abc8-c32b4365c25f">
