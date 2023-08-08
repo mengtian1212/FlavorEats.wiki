@@ -25,3 +25,7 @@
 
 ## Shopping carts dropdowns
 <img width="554" alt="shopping-carts" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/ef74a2c4-99d0-4714-86f3-f42f0a415d89">
+
+## Checkout page
+<img width="761" alt="checkout-page" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/9da45983-0826-4aed-b3b0-4a8f1dd251a8">
+
