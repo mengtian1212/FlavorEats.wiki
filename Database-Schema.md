@@ -1,1 +1,1 @@
-<img width="1110" alt="schema1" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/cca18ff9-e100-4aad-b1d9-a97ec85d46f0">
+<img width="1113" alt="schema1" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/b447c65b-7bda-4e8e-9329-c376bb8ccb93">
