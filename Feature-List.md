@@ -62,3 +62,6 @@ Google Maps API Used
 * Google Places API
 * Google Directions API
 * Google Geocoding API
+
+### AWS Implementation
+* Users should be able to upload the images as files and stored through AWS.
