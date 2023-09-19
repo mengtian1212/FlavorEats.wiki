@@ -1,7 +1,8 @@
 ## Backend Endpoints
 | REQUEST | PURPOSE | 
 | ------- | ------- | 
-| GET /api/cart/ | Gets all items from the cart for the user | 
-| POST /api/cart/ | Adds a product to a cart |
+| GET /api/auth/ | Authenticates a user| 
+| POST /api/auth/login | Logs a user in |
+|GET /api/auth/logout|Logs a user out|
 
 ## Frontend Routes
