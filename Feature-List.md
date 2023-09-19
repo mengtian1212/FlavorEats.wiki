@@ -38,7 +38,7 @@
 
 ### 8. Recommendation
 * Users should be able to view the retaurant recommendation list based on their geolocation infomation.
-* Users should be able to view the recommended dishes in the main page for quick direction.
+* Users should be able to view the recommended dishes in the main page for quick addition to their cart.
 * Users should be able to view the popular dishes in the single restaurant page.
 * Users should be able to apply multiple filters to restaurants and menu items for easier selection.
 
