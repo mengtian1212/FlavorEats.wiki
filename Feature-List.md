@@ -28,7 +28,7 @@
 * Users should be able to view receipts for their past orders.
 * Users should be able to reorder with a single click for any of their past orders.
 
-### 6. Favorite Restaurants
+### 6. Favorite
 * Users should be able to favorite/unfavorite a restaurant.
 * User should be able to view their list of saved restaurants.
 
