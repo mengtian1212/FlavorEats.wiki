@@ -50,15 +50,14 @@
 * Business managers should be able to view the menu table and sort by different column names.
 
 ### Google Maps Integration
+* Users should be able to view the map of restaurant if logged out.
+* Users should be able to view the direction routes from user location to restaurant if logged in.
+* Users should be able to view the map, distance and duration after order is placed.
+* Users should be able to change their address with autocomplete and the added convenience of automatic geolocation tracking information.
+* Users should be able to view all restaurants nearby their current locations.
 
 API Used
 * Google Maps JavaScript API
 * Google Places API
 * Google Directions API
 * Google Geocoding API
-
-* Users should be able to view the map of restaurant if logged out.
-* Users should be able to view the direction routes from user location to restaurant if logged in.
-* Users should be able to view the map, distance and duration after order is placed.
-* Users should be able to change their address with autocomplete and the added convenience of automatic geolocation tracking information.
-* Users should be able to view all restaurants nearby their current locations.
