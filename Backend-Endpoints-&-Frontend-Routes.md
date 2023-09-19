@@ -1,10 +1,32 @@
 ## Backend Endpoints
-| REQUEST | PURPOSE | 
-| ------- | ------- | 
-| GET   /api/auth/      | Authenticates a user| 
-| POST  /api/auth/login | Logs a user in      |
-| GET   /api/auth/logout| Logs a user out     |
-| POST  /api/auth/signup| Creates a new user and logs them in     |
-| GET   /api/auth/unauthorized|  Returns unauthorized JSON when flask-login authentication fails|
+| REQUEST | PURPOSE |
+| ------- | ------- |
+| GET    /api/auth/                   | Authenticates a user | 
+| POST   /api/auth/login              | Logs a user in       |
+| GET    /api/auth/logout             | Logs a user out      |
+| POST   /api/auth/signup             | Creates a new user and logs them in |
+| GET    /api/auth/unauthorized       | Returns unauthorized JSON when flask-login authentication fails |
+
+| GET    /api/restaurants                        | Query for all restaurants   |
+| GET    /api/restaurants/newest                 | Query for the last created restaurant  |
+| GET    /api/restaurants/:restaurantId          | Query for a single restaurant by id  |
+| GET    /api/restaurants/favorites              | Query for all restaurants favorited by the current user|
+| POST   /api/restaurants/new                    | Create a new restaurant     |
+| PUT    /api/restaurants/:restaurantId/edit     | Update a restaurant  |
+| DELETE /api/restaurants/:restaurantId/delete   | Delete a restaurant  |
+| GET    /api/dishes/recommend              | Query for recommended dishes|
+| DELETE /api/dishes/:dishId                | Remove a menu item |
+| GET    /api/orders/past                   | Query for all past orders of the current user  |
+| GET    /api/orders/past/latest            | Query for the last order placed by the current user  |
+| GET    /api/orders/past/:orderId          | Query for a single past order by id  |
+| GET    /api/orders/past/current           | Query for all open orders of the current user  |
+| DELETE /api/orders/:orderId               | Remove an order|
+| POST   /api/orders/new-item               | Create a new order & add an item to an existing order |
+| PUT    /api/orders/:orderId/checkout      | Checkout a shopping cart |
+| POST   /api/orders/:orderId/reorder       | Reorder a past order  |
+| DELETE /api/orders/:orderId/items/:itemId | Remove an item from the order |
+| PUT    /api/orders/:orderId/items/:itemId | Update an item in an order  |
+| POST   /api/orders/:orderId/item-reviews  | Add like/dislikes reviews to order items |
+
 
 ## Frontend Routes
