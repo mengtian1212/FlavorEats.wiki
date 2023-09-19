@@ -9,7 +9,7 @@
 * Users should be able to maintain multiple shopping carts across different restaurants.
 * Users should be able to add products to their shopping cart.
 * Users should be able to remove products from their shopping cart.
-* Users should be able to preform a "transaction" to complete their purchase.
+* Users should be able to perform a "transaction" to complete their purchase.
 
 ### 3. Reviews
 * Users should be able to view all reviews on a restaurant.
