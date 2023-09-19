@@ -47,7 +47,7 @@
 * Business managers should be able to view the big orders.
 * Business managers should be able to view the top selling dishes.
 * Business managers should be able to view total (returned/new) customers statistics.
-* Business managers should be able to view the customer satifaction & menu item feedback.
+* Business managers should be able to view the customer satisfaction & menu item feedback.
 * Business managers should be able to view the menu table and sort by different column names.
 
 ### Google Maps Integration
