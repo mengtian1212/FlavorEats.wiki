@@ -29,14 +29,23 @@
 
 ### 6. Favorite Restaurants
 * Users should be able to favorite/unfavorite a restaurant.
-* User should be able to view the list of his/her saved restaurants.
+* User should be able to view the list of their saved restaurants.
 
 ### 7. Search
 * Users should be able to fuzzy search for restaurants, dishes, cuisine types, description keywords.
 * Users should be able to view the results of their search for restaurants and dishes.
 
 ### 8. Recommendation
+* Users should be able to view the retaurant recommendation list based on their geolocation infomation.
+* Users should be able to view the recommended dishes in the main page for quick direction.
+* Users should be able to view the popular dishes in the single restaurant page.
+* Users should be able to apply multiple filters to restaurants and menu items for easier selection.
 
 ### 9. Business Dashboard
+* Business managers should be able to view a hart showing the sales performance snapshot for the past 12 months.
+* Business managers should be able to view the big orders.
+* Business managers should be able to view the top selling dishes.
+* Business managers should be able to check total (returned/new) customers info.
+* Business managers should be able to view the customer satifaction & menu item feedback.
 
 ### Google Maps Integration
