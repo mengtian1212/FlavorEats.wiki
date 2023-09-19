@@ -22,6 +22,8 @@
 | GET    /api/restaurants/:restaurantId/top-orders            | Query for top orders for a restaurant |
 | GET    /api/restaurants/:restaurantId/top-selling-items     | Query for top selling items for a restaurant |
 | GET    /api/restaurants/:restaurantId/recent-reviewed-items | Query for recently reviewed menu items for a restaurant|
+| PUT    /api/reviews/:reviewId                               | Update a review for a restaurant|
+| DELETE /api/reviews/:reviewId                               | Delete a review for a restaurant|
 | GET    /api/dishes/recommend              | Query for recommended dishes|
 | DELETE /api/dishes/:dishId                | Remove a menu item |
 | GET    /api/orders/past                   | Query for all past orders of the current user  |
