@@ -51,6 +51,17 @@
   * As a user who is logged out:
     * I would like to be able to click 3 buttons for Sign up, Log in, and Log in as Demo User in the user menu.
 
+## Restaurants
+
+### View a restaurant
+* I can see the restaurant preview image on the top.
+* I can see the restaurant info: name, address, delivery fee, rating etc. 
+* On the 3rd section, I can view menu item types in this restaurant on the left side. I can view all the items in the menu and their likes.
+   * Clicking each item, I can read the details of this item. I can adjust the quantity and add this item to my shopping cart.
+* On the last section, I can view all the reviews for this restaurant.
+* I can click the like button to save this restaurant to my favorates list.
+
+
 ## Homepage
 
 * After successful login, I am redirecting to the `/` page.
@@ -64,15 +75,7 @@
 * On the left hand side, I am able to see different sorters and filters. I can filter the list of all the restaurants.
 * On the main page, I can see the list of all restaurants and its details. Clicking it will redirect me to the restaurant detail page.
 
-## Restaurants
 
-### View a restaurant
-* I can see the restaurant preview image on the top.
-* I can see the restaurant info: name, address, delivery fee, rating etc. 
-* On the 3rd section, I can view menu item types in this restaurant on the left side. I can view all the items in the menu and their likes.
-   * Clicking each item, I can read the details of this item. I can adjust the quantity and add this item to my shopping cart.
-* On the last section, I can view all the reviews for this restaurant.
-* I can click the like button to save this restaurant to my favorates list.
 
 ### Restaurant management
 * I can fill in a form to populate the description, address, preview image to create a new restaurant.
