@@ -41,7 +41,7 @@
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
 
-### User Profile
+### User Menu
 
 * On every page, I want to access my user menu by clicking on the dash button located in the top-left corner, adjacent to the logo.
   * As a user who is logged in:
