@@ -1,18 +1,27 @@
 ## Backend Endpoints
 | REQUEST | PURPOSE |
 | ------- | ------- |
-| GET    /api/auth/                   | Authenticates a user | 
-| POST   /api/auth/login              | Logs a user in       |
-| GET    /api/auth/logout             | Logs a user out      |
-| POST   /api/auth/signup             | Creates a new user and logs them in |
-| GET    /api/auth/unauthorized       | Returns unauthorized JSON when flask-login authentication fails |
-| GET    /api/restaurants                        | Query for all restaurants   |
-| GET    /api/restaurants/newest                 | Query for the last created restaurant  |
-| GET    /api/restaurants/:restaurantId          | Query for a single restaurant by id  |
-| GET    /api/restaurants/favorites              | Query for all restaurants favorited by the current user|
-| POST   /api/restaurants/new                    | Create a new restaurant     |
-| PUT    /api/restaurants/:restaurantId/edit     | Update a restaurant  |
-| DELETE /api/restaurants/:restaurantId/delete   | Delete a restaurant  |
+| GET    /api/auth/                                           | Authenticates a user | 
+| POST   /api/auth/login                                      | Logs a user in       |
+| GET    /api/auth/logout                                     | Logs a user out      |
+| POST   /api/auth/signup                                     | Creates a new user and logs them in |
+| GET    /api/auth/unauthorized                               | Returns unauthorized JSON when flask-login authentication fails |
+| GET    /api/restaurants                                     | Query for all restaurants   |
+| GET    /api/restaurants/newest                              | Query for the last created restaurant  |
+| GET    /api/restaurants/:restaurantId                       | Query for a single restaurant by id  |
+| GET    /api/restaurants/favorites                           | Query for all restaurants favorited by the current user|
+| GET    /api/restaurants/:restaurantId/dishes                | Query for all the menu items for a restaurant  |
+| POST   /api/restaurants/new                                 | Create a new restaurant     |
+| PUT    /api/restaurants/:restaurantId/edit                  | Update a restaurant  |
+| DELETE /api/restaurants/:restaurantId/delete                | Delete a restaurant  |
+| POST   /api/restaurants/:restaurantId/dishes                | Add a new menu item for a restaurant |
+| GET    /api/restaurants/:restaurantId/reviews               | Query for all the reivews of a restaurant |
+| POST   /api/restaurants/:restaurantId/reviews               | Add a new reivew of a restaurant |
+| GET    /api/restaurants/:restaurantId/orders                | Query for orders and sales volumes during the past 12 months for a restaurant |
+| GET    /api/restaurants/:restaurantId/customers             | Query for customers info for a restaurant |
+| GET    /api/restaurants/:restaurantId/top-orders            | Query for top orders for a restaurant |
+| GET    /api/restaurants/:restaurantId/top-selling-items     | Query for top selling items for a restaurant |
+| GET    /api/restaurants/:restaurantId/recent-reviewed-items | Query for recently reviewed menu items for a restaurant|
 | GET    /api/dishes/recommend              | Query for recommended dishes|
 | DELETE /api/dishes/:dishId                | Remove a menu item |
 | GET    /api/orders/past                   | Query for all past orders of the current user  |
