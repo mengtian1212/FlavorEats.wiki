@@ -6,7 +6,6 @@
 | GET    /api/auth/logout             | Logs a user out      |
 | POST   /api/auth/signup             | Creates a new user and logs them in |
 | GET    /api/auth/unauthorized       | Returns unauthorized JSON when flask-login authentication fails |
-
 | GET    /api/restaurants                        | Query for all restaurants   |
 | GET    /api/restaurants/newest                 | Query for the last created restaurant  |
 | GET    /api/restaurants/:restaurantId          | Query for a single restaurant by id  |
