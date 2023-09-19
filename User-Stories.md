@@ -53,6 +53,15 @@
 
 ## Restaurants
 
+### View all restaurants
+* 
+
+Restaurants
+Users should be able to view all restaurants for delivery and pickup.
+Users should be able to create a restaurant.
+Users should be able to update their restaurant(s).
+Users should be able to delete their restaurant(s).
+
 ### View a restaurant
 * I can see the restaurant preview image on the top.
 * I can see the restaurant info: name, address, delivery fee, rating etc. 
