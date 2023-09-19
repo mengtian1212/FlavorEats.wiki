@@ -52,15 +52,15 @@
 | /restaurants | MainRestaurants page|
 | /orders      | PastOrdersPage|
 | /favorites   | FavoritePage  |
-| /search      | SearchResults |
+| /search      | SearchResults page|
 | /checkout    | CheckoutPage  |
 | /place-order | PlaceOrderPage|
-| /business/restaurant-builder| CreateRestaurant |
+| /business/restaurant-builder| CreateRestaurant page|
 | /business/restaurants       | MyAllRestaurants page|
 | /business//:restaurantId    | MyOneRestaurant page|
 | /business/:restaurantId/edit| EditRestaurant page |
 | /business/:restaurantId/items| My restaurant menu items page|
-| /business/:restaurantId/item-builder | CreateItem |
+| /business/:restaurantId/item-builder | CreateItem page|
 | /auth                                | PleaseLoginPage|
 | /unauthorized                        | UnauthorizedPage|
 | /not-found                           | NotFoundPage |
