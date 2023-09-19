@@ -50,3 +50,9 @@
 * Business managers should be able to view the menu table and sort by different column names.
 
 ### Google Maps Integration
+
+*** API Used
+* Google Maps JavaScript API
+* Google Places API
+* Google Directions API
+* Google Geocoding API
