@@ -56,8 +56,8 @@
 * Users should be able to change their address with autocomplete and the added convenience of automatic geolocation tracking information.
 * Users should be able to view all restaurants nearby their current locations.
 
-API Used
-* Google Maps JavaScript API
-* Google Places API
-* Google Directions API
-* Google Geocoding API
+> API Used
+> * Google Maps JavaScript API
+> * Google Places API
+> * Google Directions API
+> * Google Geocoding API
