@@ -31,3 +31,20 @@
 ## Past orders
 <img width="925" alt="past-orders" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/fb4d5d4a-f390-44a2-a161-5ba7834413d0">
 
+## Favorites
+<img width="920" alt="12  favorites" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/ba055c30-3e89-45ae-b799-8b14e0944e89">
+
+## Order complete
+<img width="1799" alt="13  order-complete" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/1d899015-8d09-4159-837b-8c58a2d86691">
+
+## Manage single restaurant
+<img width="641" alt="14  manage-single-restaurant" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/f3a864d3-9122-493a-89f1-ab29b1c440bc">
+<img width="869" alt="15  menu-manager" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/7b4a8949-ad24-41ab-8996-4d0299dba1b4">
+
+![21  add menu items to take order](https://github.com/mengtian1212/FlavorEats/assets/43865099/ac493bdb-8b70-4ba5-b254-d29c4c6a861e)
+
+## Store info
+<img width="226" alt="25  store info best" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/48cfdec3-6acd-43d5-9d3e-6cee12e7e119">
+
+
+
