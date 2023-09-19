@@ -40,8 +40,7 @@
 ## Manage single restaurant
 <img width="641" alt="14  manage-single-restaurant" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/f3a864d3-9122-493a-89f1-ab29b1c440bc">
 <img width="869" alt="15  menu-manager" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/7b4a8949-ad24-41ab-8996-4d0299dba1b4">
-
-![21  add menu items to take order](https://github.com/mengtian1212/FlavorEats/assets/43865099/ac493bdb-8b70-4ba5-b254-d29c4c6a861e)
+<img width="1742" alt="21  add menu items to take order2" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/4d28205f-ef43-49d0-9e1c-74539d0c05ab">
 
 ## Store info
 <img width="226" alt="25  store info best" src="https://github.com/mengtian1212/FlavorEats/assets/43865099/48cfdec3-6acd-43d5-9d3e-6cee12e7e119">
