@@ -4,11 +4,11 @@
 * Users should be able to update their restaurant(s).
 * Users should be able to delete their restaurant(s).
 
-### 2. Shopping Cart
-* Users should be able to view all products added to their cart.
+### 2. Shopping Carts
+* Users should be able to view all dishes added to their cart.
 * Users should be able to maintain multiple shopping carts across different restaurants.
-* Users should be able to add products to their shopping cart.
-* Users should be able to remove products from their shopping cart.
+* Users should be able to add dishes to their shopping cart.
+* Users should be able to remove dishes from their shopping cart.
 * Users should be able to perform a "transaction" to complete their purchase.
 
 ### 3. Reviews
@@ -19,43 +19,43 @@
 * Users should be able to review dishes by adding like/dislikes for order items.
 
 ### 4. Menu Items
-* Users should be able to view all menu items for a restaurant.
-* Users should be able to add menu items to their restaurants.
-* Users should be able to delete menu items from their restaurants.
+* Users should be able to browse all menu items for a restaurant.
+* Users should be able to add menu items to their own restaurants.
+* Users should be able to delete menu items from their own restaurants.
 
-### 5. Past Order/Reorder
+### 5. Past Orders/Reorder
 * Users should be able to view their past orders.
 * Users should be able to view receipts for their past orders.
-* Users should be able to reorder with a single click on any of their past orders.
+* Users should be able to reorder with a single click for any of their past orders.
 
 ### 6. Favorite Restaurants
 * Users should be able to favorite/unfavorite a restaurant.
-* User should be able to view the list of their saved restaurants.
+* User should be able to view their list of saved restaurants.
 
 ### 7. Search
-* Users should be able to fuzzy search for restaurants, dishes, cuisine types, description keywords.
-* Users should be able to view the results of their search for restaurants and dishes.
+* Users should be able to perform fuzzy searches for restaurants, dishes, cuisine types, description keywords.
+* Users should be able to view the results of their searches for restaurants and dishes.
 
-### 8. Recommendation
-* Users should be able to view the retaurant recommendation list based on their geolocation infomation.
-* Users should be able to view the recommended dishes in the main page for quick addition to their cart.
-* Users should be able to view the popular dishes in the single restaurant page.
-* Users should be able to apply multiple filters to restaurants and menu items for easier selection.
+### 8. Recommendations
+* Users should be presented with a list of restaurant recommendations based on their geolocation.
+* Users should be able to view recommended dishes on the main page for easy addition to their cart.
+* Users should also be able to see popular dishes on each restaurant's page.
+* Users should have the option to apply multiple filters to refine their restaurant and menu item choices.
 
 ### 9. Business Dashboard
-* Business managers should be able to view a line chart showing the sales performance snapshot over the past 12 months.
-* Business managers should be able to view the big orders.
-* Business managers should be able to view the top selling dishes.
+* Business managers should be able to view a line chart displaying sales performance snapshots over the past 12 months.
+* Business managers should be able to view the information about significant orders.
+* Business managers should be able to view the top-selling dishes.
 * Business managers should be able to view total (returned/new) customers statistics.
-* Business managers should be able to view the customer satisfaction & menu item feedback.
+* Business managers should be able to view the customer satisfaction and menu item feedback.
 * Business managers should be able to view the menu table and sort by different column names.
 
 ### Google Maps Integration
-* Users should be able to view the map of restaurant if logged out.
-* Users should be able to view the direction routes from user location to restaurant if logged in.
-* Users should be able to view the map, distance and duration after order is placed.
-* Users should be able to change their address with autocomplete and the added convenience of automatic geolocation tracking information.
-* Users should be able to view all restaurants nearby their current locations.
+* Users, when logged out, should be able to view restaurant locations on a map.
+* Users, when logged in, should be able to view directions from their current location to the selected restaurant.
+* After placing an order, users should see a map with distance and estimated delivery time.
+* Users should have the convenience of changing their address with autocomplete and automatic geolocation tracking.
+* Users should also be able to view nearby restaurants based on their current location.
 
 Google Maps API Used
 * Google Maps JavaScript API
