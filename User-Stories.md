@@ -10,7 +10,7 @@
     * I would like to be able to search for addresses with autocomplete, simplifying both input and verification processes.
   * When I enter invalid data on the sign-up form:
     * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
-    * So that I can try again without needing to refill forms I entered valid data info.
+      * So that I can try again without needing to refill forms I entered valid data info.
   * If I enter an address on the landing page, the signup page should store the address and automatically fill in specific fields in the signup form: street address, city, state, and zipcode.
   * The signup button is positioned on the landing page, in the navigation bar when the user is not logged in, and within the user menu accessible by clicking the menu button located next to the logo.
 
