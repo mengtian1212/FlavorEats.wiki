@@ -1,10 +1,10 @@
-###  Restaurants
+###  1. Restaurants
 * Users should be able to view all restaurants for delivery and pickup.
 * Users should be able to create a restaurant.
 * Users should be able to update their restaurant(s).
 * Users should be able to delete their restaurant(s).
 
-### Shopping Cart
+### 2. Shopping Cart
 * Users should be able to view all products added to their cart.
 * Users should be able to maintain multiple shopping carts across different restaurants.
 * Users should be able to add products to their shopping cart.
@@ -37,6 +37,6 @@
 
 ### Recommendation
 
-### Google Maps
+### Business Dashboard
 
-### Business Management
+### Google Maps
