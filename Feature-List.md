@@ -25,7 +25,7 @@
 
 ### 5. Past Order/Reorder
 * Users should be able to view their past orders.
-* Users should be able to view receipt for their past orders.
+* Users should be able to view receipts for their past orders.
 * Users should be able to reorder with a single click on any of their past orders.
 
 ### 6. Favorite Restaurants
