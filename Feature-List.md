@@ -11,32 +11,32 @@
 * Users should be able to remove products from their shopping cart.
 * Users should be able to preform a "transaction" to complete their purchase.
 
-### Reviews
+### 3. Reviews
 * Users should be able to view all reviews on a restaurant.
 * Users should be able to create a review for a restaurant.
 * Users should be able to update their review for a restaurant.
 * Users should be able to delete their review from a restaurant.
 * Users should be able to review dishes by adding like/dislikes for order items.
 
-### Menu Items
+### 4. Menu Items
 * Users should be able to view all menu items for a restaurant.
 * Users should be able to add menu items to their restaurants.
 * Users should be able to delete menu items from their restaurants.
 
-### Past Order/Reorder
+### 5. Past Order/Reorder
 * Users should be able to view their past orders.
 * Users should be able to reorder with a single click on any of their past orders.
 
-### Favorite Restaurant
+### 6. Favorite Restaurants
 * Users should be able to favorite/unfavorite a restaurant.
 * User should be able to view the list of his/her saved restaurants.
 
-### Search
+### 7. Search
 * Users should be able to fuzzy search for restaurants, dishes, cuisine types, description keywords.
 * Users should be able to view the results of their search for restaurants and dishes.
 
-### Recommendation
+### 8. Recommendation
 
-### Business Dashboard
+### 9. Business Dashboard
 
-### Google Maps
+### Google Maps Integration
