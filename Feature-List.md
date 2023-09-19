@@ -42,10 +42,11 @@
 * Users should be able to apply multiple filters to restaurants and menu items for easier selection.
 
 ### 9. Business Dashboard
-* Business managers should be able to view a hart showing the sales performance snapshot for the past 12 months.
+* Business managers should be able to view a line chart showing the sales performance snapshot for the past 12 months.
 * Business managers should be able to view the big orders.
 * Business managers should be able to view the top selling dishes.
-* Business managers should be able to check total (returned/new) customers info.
+* Business managers should be able to view total (returned/new) customers statistics.
 * Business managers should be able to view the customer satifaction & menu item feedback.
+* Business managers should be able to view the menu table and sort by different column names.
 
 ### Google Maps Integration
