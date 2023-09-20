@@ -54,7 +54,17 @@
 ## Restaurants
 
 ### View all restaurants
-* 
+* As a logged in user on the `/restaurants` page, I want to be able to view:
+  * A navigation bar positioned at the top of every page, featuring:
+    * A user menu dropdown button on the left side, comprising:
+      * A welcoming message("Hello, <user>").
+      * A button to access past orders.
+      * A button to access favorited restaurants.
+      * 2 buttons for managing and creating new restaurants.
+      * A logout button.
+   * The logo situated to the right of the menu button, serving as a link to the homepage.
+   * A central search bar.
+   * In the top right corner, a "Past Orders" button and a shopping cart button that reveals current order items in a side panel.
 
 Restaurants
 Users should be able to view all restaurants for delivery and pickup.
