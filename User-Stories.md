@@ -68,12 +68,26 @@
   * A category filter bar for sorting restaurants by category. Clicking the category icon I can view the search results for the category.
   * Beneath the category filter bar, a side show enabling quick browsing of various options.
   * In the main section, 4 sections including "Popular restaurants nearby location", "newest created restaurant", "recommended dishes", and by default "all restaurants".
-    * Each restaurant card include a preview image, restaurant name, star rating, delivery fee, and price range. Clicking it will redirect me to the restaurant detail page.
+    * Each restaurant card includes a preview image, restaurant name, star rating, delivery fee, and price range. Clicking it will redirect me to the restaurant detail page.
     * To the left of the restaurants, filters and sorters for specifying price range, diatery type, etc.
 
-Restaurants
-Users should be able to view all restaurants for delivery and pickup.
-Users should be able to create a restaurant.
+### View a single restaurant
+* As a logged in user on the `/restaurants/:restaurantId` page, I want to be able to view:
+    * An image displayed at the top, accompanied by restaurant information below, including the name, rating, cuisine type, and price range.
+    * Clicking "View map", I want to be able to open a modal showing the store details and the Google map direction.
+    * Below the restaurant information, there is a list of item tiles organized by item type. Each tile features an item image, name, price, and a "+" 
+    * button that opens a modal for adding the item to your cart.
+    * Within the modal, you have the option to zoom in the item image, adjust the quantity and then add the item to your cart.
+    * Following the menu, there is a list of reviews for the restaurant.
+* As a logged out user on the `/restaurants/:restaurantId` page, I want to be able to view similar infomation, except:
+    * The store map only shows the store location, not direction.
+    * Within the item modal, I have the capability to modify the quantity. However, upon clicking the "Add to cart" button, a warning message will appear, stating, "Please log in to add items to the cart.
+
+### Create a new restaurant
+
+
+
+
 Users should be able to update their restaurant(s).
 Users should be able to delete their restaurant(s).
 
