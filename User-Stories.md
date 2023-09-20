@@ -98,25 +98,19 @@
 * After clicking the button, I expect a pop-up window to appear, requesting confirmation of my deletion choice. This additional step ensures that I confirm my decision before the deletion is finalized.
 
 ## Orders
-* I can view the items add to my shopping cart.
-* I can create several shopping carts simultaneously.
-   * By clicking on the top right shopping cart icons, I can view the list of all my shopping carts.
-   * In each shopping cart, I am view the restaurant name, address, all the items, their quantities, and the subtotal price before checkout.
-* Clicking on the `...` button I am able to clear this shopping cart.
-* Clicking the `Add items` I will close the dropdown menu and go to the restaurant page to continue adding/updating items.
-* I can click `Go to checkout` button redirecting me to the checkout page.
-* In the checkout page, I am able to update the delivery method, tip and view the order summary and total price for this order.
+* I have the option to review the items added to my shopping cart.
+* I can simultaneously create multiple shopping carts.
+* By clicking on the shopping cart icons in the top right corner, I can access a list of all my shopping carts.
+  * Inside each shopping cart, I can view details such as the restaurant name, address, a list of all items with quantities, and the subtotal before proceeding to checkout.
+  * Clicking on the '...' button allows me to clear the contents of a specific shopping cart.
+  * Selecting 'Add items' will close the dropdown menu and take me to the restaurant's page to continue adding or updating items.
+  * I can click on the 'Go to checkout' button, which will redirect me to the checkout page.
+On the checkout page, I have the option to modify the delivery method, provide a tip, and review the order summary along with the total price for the order.
 
 ## Reviews
 * In the user menu, I can click the Orders buttons to view all the past orders.
 * For each order, I can click to view the restaurant. I can rate my order to submit my reviews including rating, comment for the restaurant and likes/dislikes for dishes in the orders.
 
-2. Shopping Carts
-Users should be able to view all dishes added to their cart.
-Users should be able to maintain multiple shopping carts across different restaurants.
-Users should be able to add dishes to their shopping cart.
-Users should be able to remove dishes from their shopping cart.
-Users should be able to perform a "transaction" to complete their purchase.
 3. Reviews
 Users should be able to view all reviews on a restaurant.
 Users should be able to create a review for a restaurant.
