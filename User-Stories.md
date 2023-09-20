@@ -89,18 +89,13 @@
     * Upon clicking the link, I should be directed to the new business registration form.
 * If I input incorrect data into the new restaurant form, I expect the website to provide clear feedback on the specific validation errors.  
 
-### Update a new restaurant
+### Update a restaurant
 * As a logged in user on the `/business/:businessId` page, I want to be able to edit my restaurant by simply clicking an "Edit store profile" button. This action will redirect me to the `/business/:businessId/edit` form page, allowing me to make changes to my restaurants details or menu.
 * If I input incorrect data into the new restaurant form, I expect the website to provide clear feedback on the specific validation errors. 
 
-Users should be able to delete their restaurant(s).
-
-
-
-### Restaurant management
-* I can fill in a form to populate the description, address, preview image to create a new restaurant.
-* In the restaurant manager, I can click add menu items to open up a form to add a new menu item to the restaurant.
-* In the restaurant manager, I can click delete restaurant button to delete this restaurant.
+### Delete a restaurant
+* As a logged in user on the `/business/:businessId` page, I want to be able to delete my restaurant by clicking an "Delete store" button. 
+* After clicking the button, I expect a pop-up window to appear, requesting confirmation of my deletion choice. This additional step ensures that I confirm my decision before the deletion is finalized.
 
 ## Orders
 * I can view the items add to my shopping cart.
