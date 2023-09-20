@@ -65,34 +65,17 @@
    * The logo situated to the right of the menu button, serving as a link to the homepage.
    * A central search bar.
    * In the top right corner, a "Past Orders" button and a shopping cart button that reveals current order items in a side panel.
+  * A category filter bar for sorting restaurants by category. Clicking the category icon I can view the search results for the category.
+  * Beneath the category filter bar, a side show enabling quick browsing of various options.
+  * In the main section, 4 sections including "Popular restaurants nearby location", "newest created restaurant", "recommended dishes", and by default "all restaurants".
+    * Each restaurant card include a preview image, restaurant name, star rating, delivery fee, and price range. Clicking it will redirect me to the restaurant detail page.
+    * To the left of the restaurants, filters and sorters for specifying price range, diatery type, etc.
 
 Restaurants
 Users should be able to view all restaurants for delivery and pickup.
 Users should be able to create a restaurant.
 Users should be able to update their restaurant(s).
 Users should be able to delete their restaurant(s).
-
-### View a restaurant
-* I can see the restaurant preview image on the top.
-* I can see the restaurant info: name, address, delivery fee, rating etc. 
-* On the 3rd section, I can view menu item types in this restaurant on the left side. I can view all the items in the menu and their likes.
-   * Clicking each item, I can read the details of this item. I can adjust the quantity and add this item to my shopping cart.
-* On the last section, I can view all the reviews for this restaurant.
-* I can click the like button to save this restaurant to my favorates list.
-
-
-## Homepage
-
-* After successful login, I am redirecting to the `/` page.
-* On the nav bar, 
-   * I can switch between delivery or pickup method.
-   * I can see my delivery address.
-   * I can search restaurants by typing restaurant names, dish names.
-   * On the right side, I am able to see the number of shopping carts button. Clicking it I can view the list of shopping carts.
-
-* I can see different restaurant categories and its icons. Clicking the icon I can view the search results for the category.
-* On the left hand side, I am able to see different sorters and filters. I can filter the list of all the restaurants.
-* On the main page, I can see the list of all restaurants and its details. Clicking it will redirect me to the restaurant detail page.
 
 
 
