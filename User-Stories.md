@@ -84,11 +84,15 @@
     * Within the item modal, I have the capability to modify the quantity. However, upon clicking the "Add to cart" button, a warning message will appear, stating, "Please log in to add items to the cart.
 
 ### Create a new restaurant
+* As a logged in user on the `/business/restaurant-builder` page, I want to be able to create a new restaurant:
+    * Access the "Create your restaurant" link located in the site's sidebar from any page.
+    * Upon clicking the link, I should be directed to the new business registration form.
+* If I input incorrect data into the new restaurant form, I expect the website to provide clear feedback on the specific validation errors.  
 
+### Update a new restaurant
+* As a logged in user on the `/business/:businessId` page, I want to be able to edit my restaurant by simply clicking an "Edit store profile" button. This action will redirect me to the `/business/:businessId/edit` form page, allowing me to make changes to my restaurants details or menu.
+* If I input incorrect data into the new restaurant form, I expect the website to provide clear feedback on the specific validation errors. 
 
-
-
-Users should be able to update their restaurant(s).
 Users should be able to delete their restaurant(s).
 
 
@@ -112,11 +116,6 @@ Users should be able to delete their restaurant(s).
 * In the user menu, I can click the Orders buttons to view all the past orders.
 * For each order, I can click to view the restaurant. I can rate my order to submit my reviews including rating, comment for the restaurant and likes/dislikes for dishes in the orders.
 
-1. Restaurants
-Users should be able to view all restaurants for delivery and pickup.
-Users should be able to create a restaurant.
-Users should be able to update their restaurant(s).
-Users should be able to delete their restaurant(s).
 2. Shopping Carts
 Users should be able to view all dishes added to their cart.
 Users should be able to maintain multiple shopping carts across different restaurants.
